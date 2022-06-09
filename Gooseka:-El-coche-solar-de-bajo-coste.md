@@ -62,11 +62,14 @@ Una vez impresos se obtendrían los distintos componentes:
 
 ![Piezas del engranaje impresas](https://user-images.githubusercontent.com/7602074/172948601-8681a0e7-3e20-4ffe-88da-299028a6e595.jpg)
 
+Para la impresión se ha usado la siguiente configuración:
+
+TODO
+
 Las reductoras son las que dan el sonido característico al coche como se puede ver en el siguiente vídeo:
 
 
 [Video](https://user-images.githubusercontent.com/7602074/172948160-9d5675e3-7cf5-4309-91d8-d48e0553ae2a.mp4)
-TODO
 
 Las ruedas van unidas al sol del engranaje mientras que el motor va unido a la galaxia. El montaje final quedaría tal y como se muestra en la imagen:
 
