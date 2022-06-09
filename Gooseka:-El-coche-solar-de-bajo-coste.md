@@ -34,6 +34,8 @@ Teniendo en cuenta estas limitaciones y nuestro objetivo de pasarlo bien hemos d
 
 El siguiente esquema muestra la arquitectura de Gooseka y los distintos proyectos de los que se compone. A todos ellos se puede llegar desde el proyecto principal [https://github.com/dchaves/gooseka](https://github.com/dchaves/gooseka): 
 
+![Arquitectura](https://user-images.githubusercontent.com/7602074/172947469-1403e9e2-dcec-40e6-813e-1fb89a5e199f.png)
+
 Los proyectos principales son gooseka-obu (lo que va en el coche), gooseka-rsu (el receptor de la controladora que se ejecuta en otro ESP32) y gooseka-controller (que se ejecuta en el portátil).
 
 
