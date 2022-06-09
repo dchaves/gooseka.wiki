@@ -1,1 +1,32 @@
-Welcome to the gooseka wiki!
+# Introducción
+
+Gooseka es un coche solar que hemos diseñado para participar en la V Regata Solar de Marine Instruments (año 2022). [https://www.regatasolar.org/](https://www.regatasolar.org/)
+
+
+El nombre de Gooseka viene del videojuego _Alex Kidd and the Miracle World_. Gooseka era el primer enemigo al que se derrotaba jugando a piedra, papel, tijera.
+
+
+## Aspectos relevantes de la normativa de competición
+
+El objetivo es diseñar un coche que se impulse únicamente con energía solar (se admite almacenar energía una vez que la carrera ha empezado pero nunca en baterías - si se admite el uso de supercondensadores).
+
+Se puede usar batería para alimentar la electrónica (para evitar que la radio se caiga durante la carrera) pero nunca se puede alimentar los motores con dicha batería.
+
+Teniendo en cuenta estas limitaciones y nuestro objetivo de pasarlo bien hemos diseñado Gooseka con ciertas características bastante peculiares.
+
+## Características
+
+* Gooseka es un coche que tiene dos motores (uno por rueda) con giro diferencial. Estos motores se colocan en la parte delantera. En la parte trasera lleva una bola (debidamente engrasada) para reducir el punto de contacto con el suelo al mínimo. Esta configuración hace que el coche sea muy nervioso y un tanto difícil de conducir pero muy divertido a la vez.
+
+* Para la radio usamos un ESP32 con WiFi y LORA pudiendo conducir con cualquiera de ellas indistintamente. No usamos una radio RC estándar pero este coche no se conduce de una manera muy tradicional. 
+
+* Obtenemos telemetría de los motores leyendo del ESC por puerto serie. Esto nos da mediciones de tensión y corriente (también las revoluciones de los motores). Aunque estas medidas son algo ruidosas, las empleamos para un MPPT sencillo. Cada cierto tiempo se envían las medidas de telemetría obtenidas de los motores junto con otros valores internos (p.e. PWM de los motores o valores de control interno) al controlador que está en un portátil. Estas medidas se envían por MQTT a un Elastic que después se puede consultar con Kibana.
+
+* Para programar usamos FreeRTS a través de PlatformIO para simplificar su configuración. 
+
+## Arquitectura de los proyectos
+
+El siguiente esquema muestra la arquitectura de Gooseka y los distintos proyectos de los que se compone. A todos ellos se puede llegar desde el proyecto principal: 
+
+
+
