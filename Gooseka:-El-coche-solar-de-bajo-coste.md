@@ -6,9 +6,13 @@ Gooseka es un coche solar que hemos diseñado para participar en la V Regata Sol
 El nombre de Gooseka viene del videojuego _Alex Kidd and the Miracle World_. Gooseka era el primer enemigo al que se derrotaba jugando a piedra, papel, tijera.
 
 
+
+
+
+
 ## Aspectos relevantes de la normativa de competición
 
-El objetivo es diseñar un coche que se impulse únicamente con energía solar (se admite almacenar energía una vez que la carrera ha empezado pero nunca en baterías - si se admite el uso de supercondensadores).
+El objetivo es diseñar un coche que se impulse únicamente con energía solar (se admite almacenar energía una vez que la carrera ha empezado pero nunca en baterías - si se admite el uso de supercondensadores ya que estos pueden estar completamente descargados al principio de la carrera).
 
 Se puede usar batería para alimentar la electrónica (para evitar que la radio se caiga durante la carrera) pero nunca se puede alimentar los motores con dicha batería.
 
@@ -26,7 +30,22 @@ Teniendo en cuenta estas limitaciones y nuestro objetivo de pasarlo bien hemos d
 
 ## Arquitectura de los proyectos
 
-El siguiente esquema muestra la arquitectura de Gooseka y los distintos proyectos de los que se compone. A todos ellos se puede llegar desde el proyecto principal: 
+El siguiente esquema muestra la arquitectura de Gooseka y los distintos proyectos de los que se compone. A todos ellos se puede llegar desde el proyecto principal [https://github.com/dchaves/gooseka](https://github.com/dchaves/gooseka): 
 
 
+
+# Hardware
+
+TODO
+
+# Control
+
+
+# Reductora
+
+TODO
+
+# Telemetría
+
+TODO
 
