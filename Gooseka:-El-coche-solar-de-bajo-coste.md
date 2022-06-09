@@ -62,6 +62,10 @@ Las reductoras son las que dan el sonido característico al coche como se puede 
 [Video](https://user-images.githubusercontent.com/7602074/172948160-9d5675e3-7cf5-4309-91d8-d48e0553ae2a.mp4)
 TODO
 
+El montaje final quedaría tal y como se muestra en la imagen:
+
+![](https://user-images.githubusercontent.com/7602074/172948615-e8208c21-169a-4092-ba1b-635c4f6b85de.jpg)
+
 # Telemetría
 
 TODO
