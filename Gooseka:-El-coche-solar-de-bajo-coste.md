@@ -56,13 +56,16 @@ TODO
 
 # Reductora
 
+Para la reducción usamos engranajes planetarios impresos en 3D a los que se añadieron rodamientos en los planetas para que vayan con mayor suavidad. 
+
+
 Las reductoras son las que dan el sonido característico al coche como se puede ver en el siguiente vídeo:
 
 
 [Video](https://user-images.githubusercontent.com/7602074/172948160-9d5675e3-7cf5-4309-91d8-d48e0553ae2a.mp4)
 TODO
 
-El montaje final quedaría tal y como se muestra en la imagen:
+Las ruedas van unidas al sol del engranaje mientras que el motor va unido a la galaxia. El montaje final quedaría tal y como se muestra en la imagen:
 
 ![](https://user-images.githubusercontent.com/7602074/172948615-e8208c21-169a-4092-ba1b-635c4f6b85de.jpg)
 
