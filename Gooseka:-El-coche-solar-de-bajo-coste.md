@@ -58,6 +58,8 @@ TODO
 
 Para la reducción usamos engranajes planetarios impresos en 3D a los que se añadieron rodamientos en los planetas para que vayan con mayor suavidad. Estos engranajes son una modificación de un proyecto de thingiverse. Los modelos actualizados se pueden obtener de gooseka-3d.
 
+Estos engranajes proporcionan una reducción 1:5. No es mucho pero suficiente para que el coche pueda arrancar con los dos motores en malas condiciones solares.
+
 Una vez impresos se obtendrían los distintos componentes:
 
 ![Piezas del engranaje impresas](https://user-images.githubusercontent.com/7602074/172948601-8681a0e7-3e20-4ffe-88da-299028a6e595.jpg)
