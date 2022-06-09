@@ -56,6 +56,10 @@ TODO
 
 # Reductora
 
+Las reductoras son las que dan el sonido característico al coche como se puede ver en el siguiente vídeo:
+
+![](https://user-images.githubusercontent.com/7602074/172948160-9d5675e3-7cf5-4309-91d8-d48e0553ae2a.mp4)
+
 TODO
 
 # Telemetría
