@@ -40,7 +40,7 @@ El siguiente esquema muestra la arquitectura de Gooseka y los distintos proyecto
 
 ![Arquitectura](https://user-images.githubusercontent.com/7602074/172947469-1403e9e2-dcec-40e6-813e-1fb89a5e199f.png)
 
-Los proyectos principales son gooseka-obu (lo que va en el coche), gooseka-rsu (el receptor de la controladora que se ejecuta en otro ESP32) y gooseka-controller (que se ejecuta en el portátil).
+Los proyectos principales son gooseka-obu (lo que va en el coche), gooseka-rsu (el receptor de la controladora que se ejecuta en otro ESP32) y gooseka-controller (que se ejecuta en el portátil). En el proyecto raíz (gooseka), se puede encontrar la configuración de la base de datos para almacenar las muestras, el broker MQTT y el dashboard en Grafana para la visualización de la telemetría, todos ellos usando Docker.
 
 
 
