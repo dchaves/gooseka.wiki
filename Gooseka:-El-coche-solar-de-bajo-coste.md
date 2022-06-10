@@ -30,7 +30,7 @@ Teniendo en cuenta estas limitaciones y nuestro objetivo de pasarlo bien hemos d
 
 * Para la radio usamos un ESP32 con WiFi y LORA pudiendo conducir con cualquiera de ellas indistintamente. No usamos una radio RC estándar pero este coche no se conduce de una manera muy tradicional. 
 
-* Obtenemos telemetría de los motores leyendo del ESC por puerto serie. Esto nos da mediciones de tensión y corriente (también las revoluciones de los motores). Aunque estas medidas son algo ruidosas, las empleamos para un MPPT sencillo. Cada cierto tiempo se envían las medidas de telemetría obtenidas de los motores junto con otros valores internos (p.e. PWM de los motores o valores de control interno) al controlador que está en un portátil. Estas medidas se envían por MQTT a un Elastic que después se puede consultar con Kibana.
+* Obtenemos telemetría de los motores leyendo del ESC por puerto serie. Esto nos da mediciones de tensión y corriente (también las revoluciones de los motores). Aunque estas medidas son algo ruidosas, las empleamos para un MPPT sencillo. Cada cierto tiempo se envían las medidas de telemetría obtenidas de los motores junto con otros valores internos (p.e. PWM de los motores o valores de control interno) al controlador que está en un portátil. Estas medidas se envían por MQTT a un InfluxDB que después se puede consultar con Grafana.
 
 * Para programar usamos FreeRTS a través de PlatformIO para simplificar su configuración. 
 
