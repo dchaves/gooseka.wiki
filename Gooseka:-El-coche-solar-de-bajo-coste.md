@@ -28,7 +28,7 @@ Teniendo en cuenta estas limitaciones y nuestro objetivo de pasarlo bien hemos d
 
 ### Características
 
-* Gooseka es un coche que tiene dos motores (uno por rueda) con giro diferencial. Estos motores se colocan en la parte delantera. En la parte trasera lleva una bola (debidamente engrasada) para reducir el punto de contacto con el suelo al mínimo. Esta configuración hace que el coche sea muy nervioso y un tanto difícil de conducir pero muy divertido a la vez.
+* Gooseka es un coche que tiene dos motores (uno por rueda) con giro diferencial. Estos motores se colocan en la parte delantera. En la parte trasera lleva una bola (debidamente engrasada) para reducir el punto de contacto con el suelo al mínimo. ¿Por qué dos motores? Primero lo pensamos como broma, luego vimos que arrancaba el coche así que tiramos para delante con la idea. Esta configuración hace que el coche sea muy nervioso y un tanto difícil de conducir pero muy divertido a la vez.
 
 * Para la radio usamos un ESP32 con WiFi y LORA pudiendo conducir con cualquiera de ellas indistintamente. No usamos una radio RC estándar pero este coche no se conduce de una manera muy tradicional. 
 
