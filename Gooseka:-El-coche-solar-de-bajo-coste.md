@@ -81,7 +81,12 @@ Las ruedas van unidas al sol del engranaje mientras que el motor va unido a la g
 
 ![](https://user-images.githubusercontent.com/7602074/172948615-e8208c21-169a-4092-ba1b-635c4f6b85de.jpg)
 
+
 # Telemetría
+
+TODO
+
+# Software
 
 TODO
 
