@@ -111,7 +111,7 @@ docker network create --driver bridge gooseka || true
 CONTROLLER="${1:-BENCHY}"
 docker build --tag gooseka_controller gooseka-controller && docker run -it --privileged --network gooseka -v /dev/input:/dev/input --device=/dev/ttyUSB0 --env GOOSEKA=$CONTROLLER gooseka_controll
 ```
-la variable CONTROLLER indica el tipo de controlador que se va a usar. BENCHY solo envía comandos de duty de forma automática en una progresión ascendente/descendente. Para la carrera usamos el TODO
+la variable CONTROLLER indica el tipo de controlador que se va a usar. BENCHY solo envía comandos de duty de forma automática en una progresión ascendente/descendente. Para la carrera usamos el modo AUTO.
 
 ## Dashboard
 
@@ -125,7 +125,33 @@ Además de los ya mencionados tenemos algún script adicional que hemos usado du
 
 # Control
 
-TODO
+El control del coche es un poco complejo. El objetivo era que la conducción fuese todavía más asistida de lo que lo es en la actualidad aprovechándonos de los datos de la IMU pero este nos dio algunos problemas y tuvimos que optar por una solución de urgencia.
+
+Desde el control se envía al coche la velocidad lineal objetivo (duty lineal) y la diferencia entre los motores (duty angular).  Este es el formato del paquete (en structs de C). Básicamente se envían dos duties (lineal y angular) donde cada duty se compone del valor del duty propiamente dicho y de unos flags (5 bytes por duty que en la actualidad no se usan). Además de los duties se envía un magic number que actúa como CRC simple de los paquetes recibidos.
+
+```
+typedef struct __attribute__((packed)) {
+    uint8_t duty;
+    ESC_control_flags_t flags;
+} ESC_oneside_control_t;
+
+typedef struct __attribute__((packed)) {
+    ESC_oneside_control_t linear;
+    ESC_oneside_control_t angular;
+    uint8_t magic_number;
+} ESC_control_t;
+
+typedef struct __attribute__((packed)) {
+    uint8_t turbo: 1;
+    uint8_t red_led: 1;
+    uint8_t green_led: 1;
+    uint8_t blue_led: 1;
+    uint8_t reserved: 4;
+} ESC_control_flags_t;
+
+```
+
+En la configuración actual tenemos varios botones para indicar distintas velocidades objetivo y que actúan como un umbral máximo para el MPPT. Además tenemos varias combinaciones de botones para indicar distintas velocidades de giro a lo Mario Kart de la Super Nintendo (giro, giro fuerte y trompear, giro de 180).
 
 # Reductora
 
