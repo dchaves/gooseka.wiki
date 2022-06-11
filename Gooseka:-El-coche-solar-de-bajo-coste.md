@@ -15,7 +15,7 @@ TODO
 ## Aspectos relevantes de la normativa de competición
 
 
-# Potenciales Problemas
+
 
 TODO
 El objetivo es diseñar un coche que se impulse únicamente con energía solar (se admite almacenar energía una vez que la carrera ha empezado pero nunca en baterías - si se admite el uso de supercondensadores ya que estos pueden estar completamente descargados al principio de la carrera).
@@ -85,3 +85,6 @@ Las ruedas van unidas al sol del engranaje mientras que el motor va unido a la g
 
 TODO
 
+# Potenciales Problemas
+
+TODO
