@@ -210,6 +210,9 @@ TODO- Imagen de ejemplo
 
 La velocidad lineal del coche se obtiene mediante un MPPT básico (_perturbation and observe_) sobre los valores de voltaje y corriente que obtenemos de la lectura de telemetría de los motores. Estos valores se almacenan en una ventana móvil ya que son medidas bastante ruidosas. El MPPT se ejecuta a intervalos variables en el coche y modifica el duty de los motores (nunca superando el máximo que le ha marcado el usuario desde el control). Este _duty objetivo_ se ajusta para dar la velocidad angular marcada desde el control.
 
+Esta parte es un poco WIP ya que vamos probando distintas configuraciones (p.e. step variable en el MPPT). Se puede ver la versión final en:
+[MPPT Obu](https://github.com/dchaves/gooseka-obu/blob/master/src/gooseka_control.cpp)
+
 # Potenciales Problemas
 
 Hemos tenido muchos problemas sobretodo por la parte mecánica (era visto!):
