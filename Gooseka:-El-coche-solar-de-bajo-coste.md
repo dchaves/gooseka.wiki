@@ -198,6 +198,8 @@ Para la impresión se ha usado la siguiente configuración:
 
 TODO
 
+Los rodamientos empleados siguen este modelo: TODO: Link rodamientos
+
 Las reductoras son las que dan el sonido característico al coche como se puede ver en el siguiente vídeo:
 
 
