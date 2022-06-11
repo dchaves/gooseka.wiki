@@ -1,4 +1,4 @@
-__# Introducción
+# Introducción
 
 Gooseka es un coche solar que hemos diseñado para participar en la V Regata Solar de Marine Instruments (año 2022). [https://www.regatasolar.org/](https://www.regatasolar.org/)
 
