@@ -9,21 +9,24 @@ El nombre de Gooseka viene del videojuego _Alex Kidd and the Miracle World (Mast
 
 ![Gooseka Master System](https://user-images.githubusercontent.com/7602074/173196341-040a8ddf-42e3-45ef-8dfc-5bc5eb474d65.png)
 
+
+
 ## Motivación
 
-TODO
+El objetivo de Gooseka es hacer un coche divertido de bajo coste (de ahí lo de usar un puño cerrado como mascota). Se puede construir Gooseka por aproximadamente unos 80 euros + panel (en este caso el panel está proporcionado por la empresa Marine Instruments y es el mismo para todos los participantes).
 
+Comprar un coche no era una opción para nosotros. Ni tampoco usar una controladora de RC estándar por los costes que tienen. Así que optamos por usar un micro con radio (ESP32 con WiFi/LORA) para controlar el coche. Eso nos daba también mayor flexibilidad a la hora de hacer lo que queríamos puesto que tenemos control tanto en el dispositivo que íbamos a usar en el coche así como en la parte de comunicaciones y en el sistema que usaríamos para controlar el coche. Las partes de armazón del coche y mecánicas las hemos ido encontrando por ahí (hasta el cable usado para conectar el panel con el resto de componentes es un sobrante de una bobina de cable telefónico).
 
-
-## Aspectos relevantes de la normativa de competición
+### Aspectos relevantes de la normativa de competición
 
 El objetivo es diseñar un coche que se impulse únicamente con energía solar (se admite almacenar energía una vez que la carrera ha empezado pero nunca en baterías - si se admite el uso de supercondensadores ya que estos pueden estar completamente descargados al principio de la carrera).
 
 Se puede usar batería para alimentar la electrónica (para evitar que la radio se caiga durante la carrera) pero nunca se puede alimentar los motores con dicha batería.
 
+
 Teniendo en cuenta estas limitaciones y nuestro objetivo de pasarlo bien hemos diseñado Gooseka con ciertas características bastante peculiares.
 
-## Características
+### Características
 
 * Gooseka es un coche que tiene dos motores (uno por rueda) con giro diferencial. Estos motores se colocan en la parte delantera. En la parte trasera lleva una bola (debidamente engrasada) para reducir el punto de contacto con el suelo al mínimo. Esta configuración hace que el coche sea muy nervioso y un tanto difícil de conducir pero muy divertido a la vez.
 
