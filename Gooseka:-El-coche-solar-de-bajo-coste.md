@@ -100,7 +100,18 @@ Esto será normalmente necesario si tenemos más de un dispositivo conectado al 
 
 ## Control del coche.
 
-El control del coche lo hacemos con un mando de Playstation 3 estándar
+El control del coche lo hacemos con un mando de Playstation 3 estándar. Los comandos se captura con la librería *inputs* de python. Realmente cualquier mando se puede usar modificando ligeramente el código (o mismo el teclado de un PC) o cualquier otro periférico.
+
+Para iniciar la controladora se debe ejecutar el script *scripts/start_controller.sh*
+
+```
+
+#!/bin/bash
+docker network create --driver bridge gooseka || true
+CONTROLLER="${1:-BENCHY}"
+docker build --tag gooseka_controller gooseka-controller && docker run -it --privileged --network gooseka -v /dev/input:/dev/input --device=/dev/ttyUSB0 --env GOOSEKA=$CONTROLLER gooseka_controll
+```
+la variable CONTROLLER indica el tipo de controlador que se va a usar. BENCHY solo envía comandos de duty de forma automática en una progresión ascendente/descendente. Para la carrera usamos el TODO
 
 ## Dashboard
 
