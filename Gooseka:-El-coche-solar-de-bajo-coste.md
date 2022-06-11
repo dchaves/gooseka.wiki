@@ -5,7 +5,7 @@ Gooseka es un coche solar que hemos diseñado para participar en la V Regata Sol
 
 El nombre de Gooseka viene del videojuego _Alex Kidd and the Miracle World (Master System). Gooseka era el primer enemigo al que se derrotaba jugando a piedra, papel, tijera.
 
-https://user-images.githubusercontent.com/7602074/173196341-040a8ddf-42e3-45ef-8dfc-5bc5eb474d65.png
+![Gooseka Master System](https://user-images.githubusercontent.com/7602074/173196341-040a8ddf-42e3-45ef-8dfc-5bc5eb474d65.png)
 
 ## Motivación
 
