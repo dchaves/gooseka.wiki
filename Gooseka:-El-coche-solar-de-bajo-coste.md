@@ -67,7 +67,7 @@ La electrónica de Gooseka se compone básicamente de los siguientes componentes
 
 ### TODO - PUERTOS DEL ESC32?
 
-
+TODO - poner imagen de como se conecta todo??
 
 
 ### OBU (On Board Unit)
@@ -204,7 +204,7 @@ Una vez impresos se obtendrían los distintos componentes:
 
 Para la impresión se ha usado la siguiente configuración:
 
-TODO
+TODO - parámetros de configuración de la impresión que sean relevantes.
 
 Los rodamientos empleados siguen este modelo: TODO: Link rodamientos
 
