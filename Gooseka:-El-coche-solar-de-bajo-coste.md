@@ -84,11 +84,11 @@ La electrónica de Gooseka se compone básicamente de los siguientes componentes
 
 Para la parte mecánica hemos usado materiales de última generación que aportan una estabilidad y ventaja de peso sin igual.
 
-Son perfiles de aluminio unidos por madera de pino para aguantar el panel y la electrónica en el sitio. 
+Son perfiles de aluminio unidos por madera de pino para aguantar el panel y la electrónica en el sitio. Además lleva una canica en la parte trasera para proporcionar un punto de apoyo.  
 
 En esta imagen se puede ver el resultado:
 
-TODO - imagen de la parte de abajo
+TODO - imagen chula de la parte de abajo
 
 # Software
 
