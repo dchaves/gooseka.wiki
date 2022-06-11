@@ -2,7 +2,7 @@ __# Introducción
 
 Gooseka es un coche solar que hemos diseñado para participar en la V Regata Solar de Marine Instruments (año 2022). [https://www.regatasolar.org/](https://www.regatasolar.org/)
 
-TODO-imagen intro
+TODO-imagen intro (Gooseka foto chula)
 
 
 El nombre de Gooseka viene del videojuego _Alex Kidd and the Miracle World (Master System). Gooseka era el primer enemigo al que se derrotaba jugando a piedra, papel, tijera. Un humanoide con cabeza de puño cerrado (piedra).
@@ -22,7 +22,6 @@ Comprar un coche no era una opción para nosotros. Ni tampoco usar una controlad
 El objetivo es diseñar un coche que se impulse únicamente con energía solar (se admite almacenar energía una vez que la carrera ha empezado pero nunca en baterías - si se admite el uso de supercondensadores ya que estos pueden estar completamente descargados al principio de la carrera).
 
 Se puede usar batería para alimentar la electrónica (para evitar que la radio se caiga durante la carrera) pero nunca se puede alimentar los motores con dicha batería.
-
 
 Teniendo en cuenta estas limitaciones y nuestro objetivo de pasarlo bien hemos diseñado Gooseka con ciertas características bastante peculiares.
 
@@ -54,7 +53,34 @@ Además Gooseka se compone de otros proyectos:
 
 # Hardware
 
-TODO
+La electrónica de Gooseka se compone básicamente de los siguientes componentes:
+
+## Lista de materiales
+### Coche
+* 2x Motores brushless - [Racerstar BR2830 850KV 2-4S](https://www.banggood.com/es/Racerstar-BR2830-850KV-2-4S-Brushless-Motor-For-RC-Airplane-p-1128160.html?rmmds=detail-left-hotproducts__5&cur_warehouse=CN)
+* 2x ESC BLHeli32 - [Razor32 V2 35A BLheli_32 3-6S](https://www.banggood.com/es/Razor32-V2-35A-BLheli_32-3-6S-DShot1200-ESC-w-RGB-LED-Current-Sensor-Bidirectional-for-RC-Drone-p-1398234.html?rmmds=search&cur_warehouse=CN)
+* 2x Ruedas - [Neumáticos de goma para HSP HPI Tamiya 1/10](https://www.banggood.com/es/4PCS-12mm-Hub-Wheel-Rims-Rubber-Tires-for-HSP-HPI-Tamiya-1-10-On-road-Drift-Rc-Car-Parts-p-1378475.html?rmmds=search&cur_warehouse=CN)
+* 1x Rodamiento - [Rodamiento de bola](https://banggood.com/es/58-Inch-Transfer-Bearing-Unit-Conveyor-Roller-Wheel-Mounted-Ball-Bearing-p-1011925.html?akmClientCountry=ES&rmmds=detail-bottom-alsolike)
+* 1x IMU 9DoF - [Giróscopo](https://tienda.bricogeek.com/descatalogado/1037-sparkfun-imu-mpu-9250.html)
+
+
+
+### TODO - PUERTOS DEL ESC32?
+
+
+
+
+### OBU (On Board Unit)
+* 1x CPU con radio LoRa - [LILYGO® TTGO ESP32 SX1276 LoRa 868MHz](https://www.banggood.com/es/LILYGO-TTGO-2Pcs-ESP32-SX1276-LoRa-868MHz-bluetooth-WI-FI-Lora-Internet-Antenna-Development-Board-For-Arduino-p-1295045.html?rmmds=search&cur_warehouse=CN)
+
+### RSU (Road Side Unit)
+* 1x CPU con radio LoRa - [LILYGO® TTGO ESP32 SX1276 LoRa 868MHz](https://www.banggood.com/es/LILYGO-TTGO-2Pcs-ESP32-SX1276-LoRa-868MHz-bluetooth-WI-FI-Lora-Internet-Antenna-Development-Board-For-Arduino-p-1295045.html?rmmds=search&cur_warehouse=CN)
+
+### Otros componentes
+* 1x PC con SO Linux (Debian o similar) y Docker v19.03.6
+* 1x Mando USB con controles analógicos (p.ej. PS3 SixAxis)
+
+### Mecánica
 
 # Software
 
