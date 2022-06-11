@@ -29,7 +29,7 @@ Teniendo en cuenta estas limitaciones y nuestro objetivo de pasarlo bien hemos d
 
 * Obtenemos telemetría de los motores leyendo del ESC por puerto serie. Esto nos da mediciones de tensión y corriente (también las revoluciones de los motores). Aunque estas medidas son algo ruidosas, las empleamos para un MPPT sencillo. Cada cierto tiempo se envían las medidas de telemetría obtenidas de los motores junto con otros valores internos (p.e. PWM de los motores o valores de control interno) al controlador que está en un portátil. Estas medidas se envían por MQTT a un InfluxDB que después se puede consultar con Grafana.
 
-* Para programar usamos FreeRTS a través de PlatformIO para simplificar su configuración. 
+* Para programar usamos FreeRToS a través de PlatformIO para simplificar su configuración. 
 
 ## Arquitectura de los proyectos
 
@@ -123,7 +123,7 @@ En esta BBDD se recogen datos de telemetría del coche como información de los 
 
 Además de los ya mencionados tenemos algún script adicional que hemos usado durante el desarrollo (p.e. el script *scripts/dump_samples.sh* exporta los datos de telemetría presentes en InfluxDB en un formato csv para su análisis.
 
-# Control
+# (Des)Control
 
 El control del coche es un poco complejo. El objetivo era que la conducción fuese todavía más asistida de lo que lo es en la actualidad aprovechándonos de los datos de la IMU pero este nos dio algunos problemas y tuvimos que optar por una solución de urgencia.
 
@@ -179,10 +179,41 @@ Las ruedas van unidas al sol del engranaje mientras que el motor va unido a la g
 
 # Telemetría
 
-TODO
+El paquete de telemetría se compone de valores para el motor izquierdo y valores para el motor derecho. Muchos de estos valores se obtienen mediante lecturas por puerto serie de los ESCs (erpm, current, voltage, power). El valor de duty es el valor del PWM para cada motor. En temperature envíamos las medidas de la velocidad angular obtenidas con la IMU.
 
+```
+typedef struct __attribute__((packed)) {
+    uint32_t timestamp;
+    uint16_t temperature;
+    uint16_t voltage;
+    uint16_t current;
+    uint16_t power;
+    uint16_t erpm;
+    uint8_t duty;
+} ESC_oneside_telemetry_t;
 
+typedef struct __attribute__((packed)) {
+    ESC_oneside_telemetry_t left;
+    ESC_oneside_telemetry_t right;
+} ESC_telemetry_t;
+
+```
+
+Internamente se realizan muchas más medidas de las que se envían por radio (limitamos la cantidad de mensajes para no saturar el canal con mensajes de telemetría). Las medidas que se realizan internamente se usan para actualizar los valores del MPPT y en un futuro se usarán para ajustar la velocidad angular del coche mediante un PID angular.
+
+Estos datos se envían al controlador y si se ha lanzado el dashboard se envían a un InfluxDB que se puede consultar con Grafana.
+
+TODO- en que dirección?
+TODO- Imagen de ejemplo
+
+# MPPT
+
+La velocidad lineal del coche se obtiene mediante un MPPT básico (_perturbation and observe_) sobre los valores de voltaje y corriente que obtenemos de la lectura de telemetría de los motores. Estos valores se almacenan en una ventana móvil ya que son medidas bastante ruidosas. El MPPT se ejecuta a intervalos variables en el coche y modifica el duty de los motores (nunca superando el máximo que le ha marcado el usuario desde el control). Este _duty objetivo_ se ajusta para dar la velocidad angular marcada desde el control.
 
 # Potenciales Problemas
 
-TODO
+Hemos tenido muchos problemas sobretodo por la parte mecánica (era visto!):
+
+* Los engranajes planetarios llevan tornillos para agarrar la rueda al sol. Estos tornillos (independientemente de lo pegados que estuvieran) acababan por desenroscarse del sol y atascaban una de las ruedas (esto ocurría en la rueda que gira en la misma dirección en la que se desenrosca el tornillo puesto que la otra gira en sentido contrario). La solución fue incluir una doble tuerca para que al desenroscar las tuercas hagan de tope y no desenrosque el tornillo (TODO- imagen).
+
+* El coche no tiene amortiguación alguna. Por este motivo los tornillos que apretan las ruedas al tornillo que actúa de eje acaban desenroscándose al poco tiempo. Hemos optado por poner un poco de cinta aislante para evitar perder los tornillos (TODO -imagen).
