@@ -1,4 +1,4 @@
-# Introducción
+__# Introducción
 
 Gooseka es un coche solar que hemos diseñado para participar en la V Regata Solar de Marine Instruments (año 2022). [https://www.regatasolar.org/](https://www.regatasolar.org/)
 
@@ -132,7 +132,7 @@ Además de los ya mencionados tenemos algún script adicional que hemos usado du
 
 El control del coche es un poco complejo. El objetivo era que la conducción fuese todavía más asistida de lo que lo es en la actualidad aprovechándonos de los datos de la IMU pero este nos dio algunos problemas y tuvimos que optar por una solución de urgencia.
 
-Desde el control se envía al coche la velocidad lineal objetivo (duty lineal) y la diferencia entre los motores (duty angular).  Este es el formato del paquete (en structs de C). Básicamente se envían dos duties (lineal y angular) donde cada duty se compone del valor del duty propiamente dicho y de unos flags (5 bytes por duty que en la actualidad no se usan). Además de los duties se envía un magic number que actúa como CRC simple de los paquetes recibidos.
+Desde el control se envía al coche la velocidad lineal objetivo (duty lineal) y la diferencia entre los motores (duty angular).  Este es el formato del paquete (en structs de C). Básicamente se envían dos duties (lineal y angular) donde cada duty se compone del valor del duty propiamente dicho y de unos flags (5 bytes por duty que en la actualidad no se usan). Además de los duties se envía un _magic number_ que actúa como CRC simple de los paquetes recibidos.
 
 ```
 typedef struct __attribute__((packed)) {
