@@ -51,6 +51,19 @@ Además Gooseka se compone de otros proyectos:
 
 TODO
 
+# Software
+
+Los distintos componentes emplean distintos lenguajes de programación:
+
+* Obu (el coche): usamos FreeRTOS configurado con PlatformIO (https://platformio.org/). 
+* RSU (radio controladora): usamos también FreeRTOS con PlaformIO.
+* Controladora: usamos python3 y lo ejecutamos en cualquier portátil/equipo que lo admita.
+* Dashboard/telemetría: es un InfluxDB con Grafana. Los datos se envían desde la controladora a través de MQTT.
+
+La forma más sencilla de configurar y usar los distintos componentes es usar Docker y los scripts que acompañan al proyecto ( [Ver scripts](https://github.com/dchaves/gooseka/tree/master/scripts)). De ahora en adelante supondremos que existe un equipo con docker instalado y que se ha creado un entorno python3 (p.e. usando [Miniconda](https://docs.conda.io/en/latest/miniconda.html) , o virtualenv)
+
+TODO
+
 # Control
 
 TODO
@@ -83,9 +96,7 @@ Las ruedas van unidas al sol del engranaje mientras que el motor va unido a la g
 
 TODO
 
-# Software
 
-TODO
 
 # Potenciales Problemas
 
