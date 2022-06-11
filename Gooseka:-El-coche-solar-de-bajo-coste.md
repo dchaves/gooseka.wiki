@@ -60,7 +60,7 @@ Los distintos componentes emplean distintos lenguajes de programación:
 * Controladora: usamos python3 y lo ejecutamos en cualquier portátil/equipo que lo admita.
 * Dashboard/telemetría: es un InfluxDB con Grafana. Los datos se envían desde la controladora a través de MQTT.
 
-La forma más sencilla de configurar y usar los distintos componentes es usar Docker y los scripts que acompañan al proyecto ( [Ver scripts](https://github.com/dchaves/gooseka/tree/master/scripts)). De ahora en adelante supondremos que existe un equipo con docker instalado y que se ha creado un entorno python3 (p.e. usando [Miniconda](https://docs.conda.io/en/latest/miniconda.html) , o virtualenv). Al usar docker no necesitamos tener instalado PlatformIO en el S.O. base.
+La forma más sencilla de configurar y usar los distintos componentes es usar Docker y los scripts que acompañan al proyecto ( [Ver scripts](https://github.com/dchaves/gooseka/tree/master/scripts)). De ahora en adelante supondremos que existe un equipo con docker. Al usar docker no necesitamos tener instalado PlatformIO en el S.O. base o python3 que es lo que usamos para controlar el coche.
 
 Se ha desarrollado el proyecto en entornos debian/ubuntu. Puede que algunas adaptaciones sean necesarias para completar el proceso en otros S.O.
 
@@ -98,7 +98,19 @@ scripts/flash_obu.sh /dev/ttyUSB1
 
 Esto será normalmente necesario si tenemos más de un dispositivo conectado al equipo usado para el desarrollo.
 
-TODO
+## Control del coche.
+
+El control del coche lo hacemos con un mando de Playstation 3 estándar
+
+## Dashboard
+
+El script *scripts/gooseka_dashboard.sh* lanza la BBDD InfluxDB (plugin de postgresql útil para guardar datos temporales) y Grafana para su visualización. Este script se lanza cuando se quiere almacenar datos del coche aunque no es necesario para el funcionamiento del resto del sistema. 
+
+En esta BBDD se recogen datos de telemetría del coche como información de los motores (eRPM, voltaje y corriente) así como información de control del coche (p.e. duty de cada motor, velocidad angular obtenida de la IMU, etc.)
+
+## Otros
+
+Además de los ya mencionados tenemos algún script adicional que hemos usado durante el desarrollo (p.e. el script *scripts/dump_samples.sh* exporta los datos de telemetría presentes en InfluxDB en un formato csv para su análisis.
 
 # Control
 
