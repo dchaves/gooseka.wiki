@@ -60,7 +60,43 @@ Los distintos componentes emplean distintos lenguajes de programación:
 * Controladora: usamos python3 y lo ejecutamos en cualquier portátil/equipo que lo admita.
 * Dashboard/telemetría: es un InfluxDB con Grafana. Los datos se envían desde la controladora a través de MQTT.
 
-La forma más sencilla de configurar y usar los distintos componentes es usar Docker y los scripts que acompañan al proyecto ( [Ver scripts](https://github.com/dchaves/gooseka/tree/master/scripts)). De ahora en adelante supondremos que existe un equipo con docker instalado y que se ha creado un entorno python3 (p.e. usando [Miniconda](https://docs.conda.io/en/latest/miniconda.html) , o virtualenv)
+La forma más sencilla de configurar y usar los distintos componentes es usar Docker y los scripts que acompañan al proyecto ( [Ver scripts](https://github.com/dchaves/gooseka/tree/master/scripts)). De ahora en adelante supondremos que existe un equipo con docker instalado y que se ha creado un entorno python3 (p.e. usando [Miniconda](https://docs.conda.io/en/latest/miniconda.html) , o virtualenv). Al usar docker no necesitamos tener instalado PlatformIO en el S.O. base.
+
+Se ha desarrollado el proyecto en entornos debian/ubuntu. Puede que algunas adaptaciones sean necesarias para completar el proceso en otros S.O.
+
+## Compilación de OBU/RSU
+
+Para compilar la OBU y el RSU tenemos los scripts, *scripts/build_obu.sh* y *scripts/build_rsu.sh*. Si vemos lo que hay dentro de uno de ellos:
+
+```
+#!/bin/bash
+docker build --tag platformio platformio
+docker run -it -v $(pwd)/gooseka-obu:/project -v platformio:/root/.platformio platformio run
+```
+
+Se genera si no existe el contenedor de PlatformIO y se compila el proyecto en gooseka-obu usando dicho contenedor.
+
+## Flasheado de OBU/RSU
+
+Los scripts *scripts/flash_obu.sh* y *scripts/flash_rsu.sh* permiten flashear el programa compilado en el coche y la radio-controladora respectivamente.
+
+Por ejemplo si vemos uno de los scripts en más detalle (*flash_obu.sh*):
+
+```
+#!/bin/bash
+DEV="${1:-/dev/ttyUSB0}"
+
+docker build --tag platformio platformio
+docker run -it -v $(pwd)/gooseka-obu:/project -v platformio:/root/.platformio --device $DEV platformio run --target upload --upload-port $DEV
+```
+
+El dispositivo por defecto está fijado a /dev/ttyUSB0 . Este se puede modificar simplemente al ejecutar el script indicándolo como primer argumento. Por ejemplo:
+
+```
+scripts/flash_obu.sh /dev/ttyUSB1
+```
+
+Esto será normalmente necesario si tenemos más de un dispositivo conectado al equipo usado para el desarrollo.
 
 TODO
 
