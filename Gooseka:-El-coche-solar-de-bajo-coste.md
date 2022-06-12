@@ -257,6 +257,10 @@ Esta parte es un poco WIP ya que vamos probando distintas configuraciones (p.e. 
 
 Hemos tenido muchos problemas sobretodo por la parte mecánica (era visto!):
 
-* Los engranajes planetarios llevan tornillos para agarrar la rueda al sol. Estos tornillos (independientemente de lo pegados que estuvieran) acababan por desenroscarse del sol y atascaban una de las ruedas (esto ocurría en la rueda que gira en la misma dirección en la que se desenrosca el tornillo puesto que la otra gira en sentido contrario). La solución fue incluir una doble tuerca para que al desenroscar las tuercas hagan de tope y no desenrosque el tornillo (TODO- imagen).
+* Los engranajes planetarios llevan tornillos para agarrar la rueda al sol. Estos tornillos (independientemente de lo pegados que estuvieran) acababan por desenroscarse del sol y atascaban una de las ruedas (esto ocurría en la rueda que gira en la misma dirección en la que se desenrosca el tornillo puesto que la otra gira en sentido contrario). La solución fue incluir una doble tuerca para que al desenroscar las tuercas hagan de tope y no desenrosque el tornillo.
 
-* El coche no tiene amortiguación alguna. Por este motivo los tornillos que apretan las ruedas al tornillo que actúa de eje acaban desenroscándose al poco tiempo. Hemos optado por poner un poco de cinta aislante para evitar perder los tornillos (TODO -imagen).
+![Engranaje con doble tuerca](https://user-images.githubusercontent.com/7602074/173234323-7f4080b5-75e0-4192-b894-579e0088d18a.jpg)
+
+* El coche no tiene amortiguación alguna. Por este motivo los tornillos que apretan las ruedas al tornillo que actúa de eje acaban desenroscándose al poco tiempo. Hemos optado por poner un poco de cinta aislante para evitar perder los tornillos.
+
+![Cinta aislante en rueda](https://user-images.githubusercontent.com/7602074/173234332-bb51753f-4f6c-4175-8262-16ebb343f34d.jpg)
