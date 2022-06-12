@@ -64,10 +64,11 @@ La electrónica de Gooseka se compone básicamente de los siguientes componentes
 
 
 
-### TODO - PUERTOS DEL ESC32?
+### OBU Pines DEL ESP32
 
-TODO - poner imagen de como se conecta todo??
+El ESP32 en la obu se conecta a los dos motores (tanto para el PWM como para la telemetría - que es un puerto sería a 9600 baudios). Además se conecta la IMU a través de I2C.
 
+Se pueden ver los pines usados en el fichero _gooseka_defs.h_ [(Definiciones de puertos usados)](https://github.com/dchaves/gooseka-obu/blob/master/src/gooseka_defs.h)
 
 ### OBU (On Board Unit)
 * 1x CPU con radio LoRa - [LILYGO® TTGO ESP32 SX1276 LoRa 868MHz](https://www.banggood.com/es/LILYGO-TTGO-2Pcs-ESP32-SX1276-LoRa-868MHz-bluetooth-WI-FI-Lora-Internet-Antenna-Development-Board-For-Arduino-p-1295045.html?rmmds=search&cur_warehouse=CN)
