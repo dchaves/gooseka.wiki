@@ -75,6 +75,13 @@ TODO - poner imagen de como se conecta todo??
 ### RSU (Road Side Unit)
 * 1x CPU con radio LoRa - [LILYGO® TTGO ESP32 SX1276 LoRa 868MHz](https://www.banggood.com/es/LILYGO-TTGO-2Pcs-ESP32-SX1276-LoRa-868MHz-bluetooth-WI-FI-Lora-Internet-Antenna-Development-Board-For-Arduino-p-1295045.html?rmmds=search&cur_warehouse=CN)
 
+
+La RSU se conecta por un cable USB al portátil usado para el control.
+
+![RSU en su caja](https://user-images.githubusercontent.com/7602074/173234337-197b98cc-7f06-45f4-9bf7-28174cdd3ee5.jpg)
+
+![RSU fuera de caja](https://user-images.githubusercontent.com/7602074/173234350-89a251cd-dbfd-4bfc-8577-9bbca1731f8f.jpg)
+
 ### Otros componentes
 * 1x PC con SO Linux (Debian o similar) y Docker v19.03.6
 * 1x Mando USB con controles analógicos (p.ej. PS3 SixAxis)
