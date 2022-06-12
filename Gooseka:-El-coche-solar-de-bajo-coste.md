@@ -2,8 +2,7 @@
 
 Gooseka es un coche solar que hemos diseñado para participar en la V Regata Solar de Marine Instruments (año 2022). [https://www.regatasolar.org/](https://www.regatasolar.org/)
 
-TODO-imagen intro (Gooseka foto chula)
-
+![Gooseka Imagen Presentación](https://user-images.githubusercontent.com/7602074/173233767-9f0b0140-617f-4e13-8f8d-3c29b0548ef7.jpg)
 
 El nombre de Gooseka viene del videojuego _Alex Kidd in the Miracle World (Master System)_. Gooseka era el primer enemigo al que se derrotaba jugando a piedra, papel, tijera. Un humanoide con cabeza de puño cerrado (piedra).
 
@@ -88,7 +87,7 @@ Son perfiles de aluminio unidos por madera de pino para aguantar el panel y la e
 
 En esta imagen se puede ver el resultado:
 
-TODO - imagen chula de la parte de abajo
+![Gooseka Imagen de la parte de abajo](https://user-images.githubusercontent.com/7602074/173233775-73376644-650c-432a-b11b-16650a580b6e.jpg)
 
 # Software
 
