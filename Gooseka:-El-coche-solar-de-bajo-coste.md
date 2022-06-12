@@ -213,7 +213,11 @@ Para la impresión se ha usado la siguiente configuración:
 
 TODO - parámetros de configuración de la impresión que sean relevantes.
 
-Los rodamientos empleados siguen este modelo: TODO: Link rodamientos
+Los rodamientos empleados siguen este modelo (por reductora): 
+* 6x 683zz
+* 1x606 
+
+Además se usan tornillos para juntar las piezas y el soporte. Todos los tornillos son M3 con cabeza helicoidal y su correspondiente tuerca.
 
 Las reductoras son las que dan el sonido característico al coche como se puede ver en el siguiente vídeo:
 
