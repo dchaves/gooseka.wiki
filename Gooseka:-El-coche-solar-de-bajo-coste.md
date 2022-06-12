@@ -211,13 +211,14 @@ Una vez impresos se obtendrían los distintos componentes:
 
 Para la impresión se ha usado la siguiente configuración:
 
-TODO - parámetros de configuración de la impresión que sean relevantes.
+La impresión se ha realizado con una Ender 5, parámetros por defecto, altura de capa 0.2 y sin soporte.
 
 Los rodamientos empleados siguen este modelo (por reductora): 
 * 6x 683zz
 * 1x606 
 
-Además se usan tornillos para juntar las piezas y el soporte. Todos los tornillos son M3 con cabeza helicoidal y su correspondiente tuerca.
+
+Además se usan tornillos para juntar las piezas y el soporte. Todos los tornillos son M3 con cabeza hexagonal y su correspondiente tuerca.
 
 Las reductoras son las que dan el sonido característico al coche como se puede ver en el siguiente vídeo:
 
