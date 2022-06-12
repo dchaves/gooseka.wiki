@@ -244,7 +244,8 @@ Internamente se realizan muchas más medidas de las que se envían por radio (li
 Estos datos se envían al controlador y si se ha lanzado el dashboard se envían a un InfluxDB que se puede consultar con Grafana.
 
 TODO- en que dirección?
-TODO- Imagen de ejemplo
+
+![Dashboard de telemetría](https://user-images.githubusercontent.com/7602074/173234526-aab13c30-324a-4e2d-b5e6-f4ed972d9b89.png)
 
 # MPPT
 
